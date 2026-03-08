@@ -1,0 +1,407 @@
+body{
+    /* overflow-x: hidden; */
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 1350px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #15120a;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.nav{
+    position:sticky;
+    top: 0%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1%;
+    
+     
+
+}
+.nav_logo{
+    width: 10vh;
+    
+}
+.nav_links{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-between; */
+    /* gap: 7%; */
+}
+
+.nav_links a{
+    
+    margin-left: 50px;
+
+    color: #fff;
+    text-decoration: none;
+}
+.nav_buttons{
+    display: flex;
+    gap: 10px;
+
+}
+#Signin_btn{
+    width: 90px;
+    padding: 7px;
+    background-color: #15120a;
+    color: #fff;
+    border-radius: 20px;
+    border: 1px solid #302f2f;
+
+}
+#Download_btn{
+    width: 90px;
+    background-color:#fff ;
+    color: #15120a;
+    border-radius: 20px;
+    border: 1px solid #302f2f;
+
+}
+.TXT_01{
+    margin-top: 150PX;
+    color: #fff;
+    font-size: 22PX;
+    
+}
+.download_macos_btn{
+    padding: 10px 10px 10px 10px;
+    font-size: 15px;
+    width: 17%;
+    background-color:#fff ;
+    color: #15120a;
+    border-radius: 20px;
+    border: 1px solid #302f2f;
+    white-space: nowrap;
+  /* Optional: add text overflow handling */
+  overflow: hidden;         /* Hides the text that goes outside the button */
+}
+.fa-thin fa-download{
+    color: #15120a;
+    
+}
+.fit-screen-img {
+    max-width: 100%; /* Ensures the image never exceeds the width of its container/screen */
+    max-height: 100vh; /* Ensures the image never exceeds the height of the viewport */
+    height: auto; /* Maintains the aspect ratio automatically */
+    display: block; /* Helps with centering if needed */
+    margin: 50px auto; /* Centers the image horizontally */
+}
+.Patners_txt{
+    text-align: center;
+    margin-top: 15PX;
+    color: #fff;
+    font-size: 12PX;
+    font-weight: 100;
+    position: center;
+    margin-top: 7%;
+
+}
+.Trusted_logo{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+    max-width: 100%; 
+    /* max-height: 100vh; */
+
+}
+.Ptnrs img{
+
+    border-radius: 5px;
+    padding: 1px;
+    width: 100%; 
+    /* max-height: auto; */
+    background-color: #302f2f;
+    /* display: block; */
+    
+}
+.featured{
+    display: flex;
+    background-color: rgb(27, 25, 18);
+    margin-top: 10%;
+}
+.feat1_txt{
+    font-size: 20px;
+    padding: 30px;
+}
+.feat1_img{
+    background-color: #302f2f;
+    margin: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+    
+    
+}
+.featured img{
+    background-color: #302f2f;
+    width: 100%;
+    padding: 20px;
+    
+}
+
+
+
+.featured_2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row-reverse;
+    background-color: rgb(27, 25, 18);
+    margin-top: 10%;
+}
+.feat2_txt{
+    width: 40%;
+    font-size: 20px;
+    padding: 30px;
+}
+.feat2_img{
+    /* width: auto; */
+    background-color: #302f2f;
+    /* margin: 20px; */
+    overflow: hidden;
+    border-radius: 10px;
+    /* padding: 100px;  */
+
+    
+    
+}
+.featured_2 img{
+
+    background-color: #302f2f;
+    width: 100%;
+    margin: 100px;
+    width: 80%; /* Set a width smaller than the container */
+} 
+.orangetxt{
+    text-decoration: none;
+}
+
+
+.featured4{
+    display: flex;
+    flex-direction:row-reverse ;
+    background-color: rgb(27, 25, 18);
+    margin-top: 10%;
+}
+.featured4 img{
+    background-color: #302f2f;
+    width: 100%;
+    padding: 20px;
+    
+}
+
+
+.test_text{
+    color: #fff;
+    text-align: center;
+    font-size: 40px ;
+    margin-top: 10%;
+
+}
+
+.testiomonolies{
+    /* width: 100%; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    font-size: 14px;
+    /* justify-content: center;
+    align-items: center; */
+    /* gap: 5px; */
+}
+
+.grid_box{
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background-color: rgb(27, 25, 18);
+    margin: 10px;
+    padding: 20px;
+    border-radius: 5px;
+    
+
+}
+.info{
+}
+.person{
+    
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+}
+.person img{
+    margin-right: 10px;
+    border-radius: 10px;
+    width: 40px;
+}
+.testimonials-des{
+    color: #fff;
+}
+
+.explore{
+
+    margin-top: 2%;
+    /* position: absolute; */
+    display: flex;
+    width: 100%;
+    gap: 30px;
+   
+}
+.expocards{
+
+
+    flex: 1;        
+    /* display: flex;
+    flex-direction: column; */
+    background-color: rgb(27, 25, 18); 
+    border: 1px solid #444;
+    border-radius: 8px;
+    width: 30vh;
+    overflow: hidden;
+    color: white;
+    /* display: flex;
+    flex-direction: column; */
+    padding: 10px;
+
+    margin: 1px;
+
+    
+}
+.expocards a{
+    text-decoration: none;
+}
+.expoimg img{
+    border-radius: 8px;
+    margin: 20px;
+    object-fit:contain;
+    
+    width: 90%;
+
+}
+
+.catalog{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4,1fr);
+
+    
+}
+.catalog-box{
+    background-color: rgb(27, 25, 18);
+    padding: 10px;
+    border-radius: 10px;
+
+}
+.cat_date{
+    font-weight: 200;
+    color: rgb(55, 53, 53);
+}
+.tool{
+    font-weight: 200;
+    color: #fff;
+
+}
+
+
+.highlights{
+
+
+    /* Breaks out of the 90% body width perfectly */
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    /* This prevents the "slider" by hiding horizontal overflow */
+    box-sizing: border-box; 
+    
+    /* Your styling */
+    background-color: rgb(27, 25, 18); 
+    color: #ffffff;
+    display: flex;
+    
+    padding: 100px;
+    gap: 20%;
+     /* Centers your footer content */
+
+
+}
+
+.highlight_cards{
+    display: grid;
+    gap: 5px;
+    grid-template-rows: repeat(4,1fr);
+
+
+    
+}
+
+.highlight_cards p{
+    font-weight: 100;
+
+
+    
+}
+.high-box{
+    border-radius: 8px;
+    width: 70%;
+    min-width: 250px;
+    background-color: rgb(38, 36, 30);
+    padding: 0 20px;
+
+    
+
+}
+.download_mac_cursor{
+
+    display: block;
+    margin: 0 auto;
+    padding: 15px 50px;
+    border-radius: 30px;
+    font-size: 20px;
+
+}
+.content{
+    
+
+     /* Breaks out of the 90% body width perfectly */
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    /* This prevents the "slider" by hiding horizontal overflow */
+    box-sizing: border-box; 
+    background-color: rgb(27, 25, 18);
+}
+.footer{
+
+    margin: 100px 200px 10px 200px;
+
+
+    color: #fff;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: repeat(8,1fr);
+}
+footer a{
+    font-weight: 100;
+    font-size: 12px;
+    color: #fff;
+    text-decoration: none;
+}
+.footer_content{
+    padding: 10px;
+}
+.footer{
+    
+}
